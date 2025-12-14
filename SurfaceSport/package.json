@@ -1,0 +1,30 @@
+{
+  "license": "MIT",
+  "scripts": {
+    "build": "encore dev",
+    "build:prod": "encore production",
+    "postinstall": "semantic-ui-css-patch",
+    "lint": "yarn lint:js",
+    "watch": "encore dev --watch"
+  },
+  "devDependencies": {
+    "@sylius-ui/frontend": "^1.0",
+    "fibers": "^5.0.3",
+    "lodash.throttle": "^4.1.1",
+    "sass-loader": "^7.0.0"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.7.2",
+    "@fortawesome/fontawesome-svg-core": "^6.7.2",
+    "@fortawesome/free-brands-svg-icons": "^6.7.2",
+    "@fortawesome/free-regular-svg-icons": "^6.7.2",
+    "@fortawesome/free-solid-svg-icons": "^6.7.2",
+    "@popperjs/core": "^2.11.8",
+    "axios": "^1.8.4",
+    "bootstrap": "^5.3.5",
+    "bootstrap.native": "^5.1.2",
+    "form-serialize": "^0.7.2",
+    "glightbox": "^3.3.1",
+    "sass": "^1.86.3"
+  }
+}

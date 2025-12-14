@@ -1,0 +1,10 @@
+// Override variables first
+$primary: #2a5c8a;
+$secondary: #e74c3c;
+
+// Then import BootstrapTheme styles
+@import '../../../../vendor/sylius/bootstrap-theme/assets/scss/main';
+
+// Import custom components
+@import 'components/header';
+@import 'components/footer';

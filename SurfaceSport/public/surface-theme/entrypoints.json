@@ -1,0 +1,12 @@
+{
+  "entrypoints": {
+    "surface-sport": {
+      "css": [
+        "/surface-theme/surface-sport.css"
+      ],
+      "js": [
+        "/surface-theme/surface-sport.js"
+      ]
+    }
+  }
+}

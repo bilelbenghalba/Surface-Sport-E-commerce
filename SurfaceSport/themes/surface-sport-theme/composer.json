@@ -1,0 +1,17 @@
+{
+    "name": "surfacesport/surface-sport-theme",
+    "description": "Surface sport theme",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "surfacesport",
+            "email": "bilelbilel132@gmail.com"
+        }
+    ],
+    "extra": {
+        "sylius-theme": {
+            "title": "Surface sport theme",
+            "parents": ["sylius/bootstrap-theme"]
+        }
+    }
+}

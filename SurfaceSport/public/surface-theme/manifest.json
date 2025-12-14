@@ -1,0 +1,23 @@
+{
+  "surface-theme/surface-sport.css": "/surface-theme/surface-sport.css",
+  "surface-theme/surface-sport.js": "/surface-theme/surface-sport.js",
+  "surface-theme/fonts/fa-solid-900.ttf": "/surface-theme/fonts/fa-solid-900.2582b0e4.ttf",
+  "surface-theme/fonts/fa-brands-400.ttf": "/surface-theme/fonts/fa-brands-400.1815e004.ttf",
+  "surface-theme/fonts/fa-solid-900.woff2": "/surface-theme/fonts/fa-solid-900.2463b90d.woff2",
+  "surface-theme/images/logo.png": "/surface-theme/images/logo.831be056.png",
+  "surface-theme/fonts/OpenSans-ExtraBoldItalic.ttf": "/surface-theme/fonts/OpenSans-ExtraBoldItalic.dcebf48a.ttf",
+  "surface-theme/fonts/OpenSans-LightItalic.ttf": "/surface-theme/fonts/OpenSans-LightItalic.0ce71e4f.ttf",
+  "surface-theme/fonts/OpenSans-MediumItalic.ttf": "/surface-theme/fonts/OpenSans-MediumItalic.7d2b40c4.ttf",
+  "surface-theme/fonts/OpenSans-SemiBoldItalic.ttf": "/surface-theme/fonts/OpenSans-SemiBoldItalic.b503364a.ttf",
+  "surface-theme/fonts/OpenSans-Italic.ttf": "/surface-theme/fonts/OpenSans-Italic.910cef95.ttf",
+  "surface-theme/fonts/OpenSans-BoldItalic.ttf": "/surface-theme/fonts/OpenSans-BoldItalic.ab9247f4.ttf",
+  "surface-theme/fonts/OpenSans-ExtraBold.ttf": "/surface-theme/fonts/OpenSans-ExtraBold.6a7a95b8.ttf",
+  "surface-theme/fonts/OpenSans-Medium.ttf": "/surface-theme/fonts/OpenSans-Medium.5b0a682f.ttf",
+  "surface-theme/fonts/OpenSans-Bold.ttf": "/surface-theme/fonts/OpenSans-Bold.45847e90.ttf",
+  "surface-theme/fonts/OpenSans-Regular.ttf": "/surface-theme/fonts/OpenSans-Regular.9a6cfa58.ttf",
+  "surface-theme/fonts/OpenSans-Light.ttf": "/surface-theme/fonts/OpenSans-Light.ba19b360.ttf",
+  "surface-theme/fonts/OpenSans-SemiBold.ttf": "/surface-theme/fonts/OpenSans-SemiBold.dcf2e322.ttf",
+  "surface-theme/fonts/fa-brands-400.woff2": "/surface-theme/fonts/fa-brands-400.c210719e.woff2",
+  "surface-theme/images/flags.png": "/surface-theme/images/flags.99f63ae7.png",
+  "surface-theme/images/sylius-logo.png": "/surface-theme/images/sylius-logo.72a9465e.png"
+}
